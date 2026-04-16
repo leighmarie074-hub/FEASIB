@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Note Summarizer and Reviewer Generator</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>AI-Based Note Summarizer and Reviewer Generator for Students</h1>
+        <hr>
+        <pre>
+        An AI tool that converts lecture notes, PDFs, or readings into simplified summaries and reviewers.
+        
+        The platform will help students save time, improve understanding, and prepare more effectively for exams.
+        </pre>
+        <br>
+        <textarea id="inputText" placeholder="Paste your notes here..."></textarea>
+        <button onclick="generateSummary()">Generate Summary</button>
+
+        <div class="output" id="outputBox"></div>
+
+<script>
+function generateSummary() {
+    let text = document.getElementById("inputText").value;
+
+    if(text === "") {
+        alert("Please enter notes first.");
+        return;
+    }
+
+    // Simulated AI Output
+    let summary = "Summary:\n- Key concept identified\n- Important points extracted\n\nReviewer:\n1. What is the main idea?\n2. Define key terms.";
+
+    document.getElementById("outputBox").innerText = summary;
+}
+</script>
+
+    </body>
+</html>
